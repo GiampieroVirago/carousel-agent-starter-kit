@@ -1,0 +1,12 @@
+{
+  "name": "carousel-agent-starter-kit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Starter kit per agenti AI che generano caroselli Instagram",
+  "scripts": {
+    "export": "node scripts/export-carousel.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.58.2"
+  }
+}

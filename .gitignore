@@ -1,0 +1,4 @@
+node_modules/
+output/hd/*.png
+output/ig1080/*.png
+.DS_Store
